@@ -21,7 +21,9 @@ Aplicativo em **Python + Streamlit** que analisa pedidos de e-commerce e gera m�
 - Plotly  
 
 ---
+## 🌐 Link do app online
 
+[Veja o app funcionando no Streamlit Cloud] https://lwwtjj5b73rqn5t2zyntpf.streamlit.app/
 ## 🚀 Como rodar localmente
 
 1. Clonar o repositório:
