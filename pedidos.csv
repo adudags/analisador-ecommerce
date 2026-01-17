@@ -1,0 +1,9 @@
+Data,PedidoID,Cliente,Produto,Categoria,Região,Valor,Quantidade
+2026-01-01,1001,Ana,Produto A,Eletrônicos,Norte,500,2
+2026-01-02,1002,Bruno,Produto B,Eletrônicos,Sul,300,1
+2026-01-03,1003,Carla,Produto C,Moda,Leste,150,3
+2026-01-04,1004,Daniel,Produto A,Eletrônicos,Oeste,450,1
+2026-01-05,1005,Elisa,Produto B,Eletrônicos,Norte,600,2
+2026-01-06,1006,Felipe,Produto C,Moda,Sul,200,1
+2026-01-07,1007,Gabriel,Produto D,Casa,Leste,700,4
+2026-01-08,1008,Helen,Produto E,Esporte,Oeste,350,2
